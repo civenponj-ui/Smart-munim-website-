@@ -4,7 +4,7 @@
   NOTE: The repository is private, so only users with repository access can download it.
 */
 
-const APK_DOWNLOAD_URL = "./Smart-munims-debug-build-20.apk";
+const APK_DOWNLOAD_URL = "/Smart-munims-debug-build-23.apk";
 
 
 document.getElementById("year").textContent = new Date().getFullYear();
